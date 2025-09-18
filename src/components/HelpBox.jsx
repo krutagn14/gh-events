@@ -17,3 +17,6 @@ HelpBox.propTypes = {
 };
 
 export default HelpBox;
+
+// Just a test comment
+
